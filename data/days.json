@@ -1,0 +1,185 @@
+[
+  {
+    "day": 1,
+    "type": "message",
+    "icon": "🏮",
+    "title": "El primer farolillo",
+    "illustration": "lantern",
+    "message": "Empieza diciembre y con él 24 pequeños trocitos de magia pensados solo para ti. ¡Feliz día 1!"
+  },
+  {
+    "day": 2,
+    "type": "game_lanterns",
+    "icon": "✨",
+    "title": "Atrapa los farolillos",
+    "target": 6,
+    "reward": "Como Rapunzel viendo las luces por primera vez: contigo todo brilla el doble."
+  },
+  {
+    "day": 3,
+    "type": "message",
+    "icon": "🦎",
+    "title": "Pascal navideño",
+    "illustration": "pascal",
+    "message": "Incluso Pascal se ha puesto su gorrito de Navidad para desearte un día precioso."
+  },
+  {
+    "day": 4,
+    "type": "scratch",
+    "icon": "🎟️",
+    "title": "Rasca tu sorpresa",
+    "secret": "Vale por un chocolate caliente con churros (o lo que más te apetezca) ☕🎄"
+  },
+  {
+    "day": 5,
+    "type": "memory",
+    "icon": "🃏",
+    "title": "Memory del Reino",
+    "reward": "¡Memoria perfecta! Te mereces un abrazo gigante hoy y todos los días."
+  },
+  {
+    "day": 6,
+    "type": "message",
+    "icon": "👑",
+    "title": "Mi princesa favorita",
+    "illustration": "crown",
+    "message": "No hace falta ninguna torre ni corona para saber que eres lo mejor de mi año."
+  },
+  {
+    "day": 7,
+    "type": "game_lanterns",
+    "icon": "🏮",
+    "title": "Noche de luces",
+    "target": 8,
+    "reward": "Cada farolillo que atrapas es un deseo bonito para nosotros."
+  },
+  {
+    "day": 8,
+    "type": "scratch",
+    "icon": "🎁",
+    "title": "Vale mágico",
+    "secret": "Vale por una noche de peli navideña + manta + chuches 🍿✨"
+  },
+  {
+    "day": 9,
+    "type": "message",
+    "icon": "☀️",
+    "title": "El sol de diciembre",
+    "illustration": "sun",
+    "message": "Aunque fuera haga frío, tu sonrisa siempre calienta más que el sol del reino."
+  },
+  {
+    "day": 10,
+    "type": "memory",
+    "icon": "🌟",
+    "title": "Parejas mágicas",
+    "reward": "Como nosotros dos: la mejor pareja del cuento."
+  },
+  {
+    "day": 11,
+    "type": "message",
+    "icon": "🎨",
+    "title": "Pintando nuestro diciembre",
+    "illustration": "lantern",
+    "message": "Si pudiera pintar las paredes de nuestra historia, las llenaría de momentos contigo."
+  },
+  {
+    "day": 12,
+    "type": "scratch",
+    "icon": "💆‍♀️",
+    "title": "Rasca y disfruta",
+    "secret": "Vale por un masaje relajante sin fecha de caducidad 💛"
+  },
+  {
+    "day": 13,
+    "type": "game_lanterns",
+    "icon": "🕯️",
+    "title": "Farolillos al vuelo",
+    "target": 9,
+    "reward": "¡Qué reflejos! Nada se te resiste, ni siquiera los farolillos."
+  },
+  {
+    "day": 14,
+    "type": "message",
+    "icon": "❄️",
+    "title": "Nieve en la torre",
+    "illustration": "crown",
+    "message": "Ya queda menos para Navidad. Gracias por hacer que cada día normal parezca especial."
+  },
+  {
+    "day": 15,
+    "type": "memory",
+    "icon": "🎄",
+    "title": "Recuerdos de Navidad",
+    "reward": "¡Completado! Guardando otro recuerdo bonito juntos."
+  },
+  {
+    "day": 16,
+    "type": "scratch",
+    "icon": "🍕",
+    "title": "Sorpresa deliciosa",
+    "secret": "Vale por cenar tu comida favorita cuando tú elijas 🍕❤️"
+  },
+  {
+    "day": 17,
+    "type": "message",
+    "icon": "🌺",
+    "title": "Flor que brilla",
+    "illustration": "sun",
+    "message": "Recordatorio diario: eres increíble, preciosa y te quiero muchísimo."
+  },
+  {
+    "day": 18,
+    "type": "game_lanterns",
+    "icon": "✨",
+    "title": "Lluvia de farolillos",
+    "target": 10,
+    "reward": "¡Campeona! Tu luz brilla más que todo el cielo de Enredados."
+  },
+  {
+    "day": 19,
+    "type": "message",
+    "icon": "🦎",
+    "title": "Consejo de Pascal",
+    "illustration": "pascal",
+    "message": "Pascal dice que hoy toca sonreír mucho y dejar que te mimen."
+  },
+  {
+    "day": 20,
+    "type": "scratch",
+    "icon": "🎶",
+    "title": "Rasca tu deseo",
+    "secret": "Vale por un paseo viendo las luces de Navidad de la mano ✨🚶‍♀️🚶‍♂️"
+  },
+  {
+    "day": 21,
+    "type": "memory",
+    "icon": "👑",
+    "title": "Último Memory",
+    "reward": "¡Solo quedan 3 días para Nochebuena! Qué ganas de celebrarlo contigo."
+  },
+  {
+    "day": 22,
+    "type": "message",
+    "icon": "🌟",
+    "title": "Casi en Nochebuena",
+    "illustration": "lantern",
+    "message": "Cada día contigo es mi parte favorita del calendario, sea diciembre o cualquier mes."
+  },
+  {
+    "day": 23,
+    "type": "game_lanterns",
+    "icon": "🏮",
+    "title": "Víspera mágica",
+    "target": 12,
+    "reward": "¡Mañana es el gran día! Prepárate para el último farolillo."
+  },
+  {
+    "day": 24,
+    "type": "message",
+    "icon": "🎄",
+    "title": "¡Feliz Nochebuena!",
+    "illustration": "crown",
+    "message": "Llegamos al día 24. Mi mejor regalo de Navidad eres tú. ¡Te quiero infinito! ❤️☀️🎄"
+  }
+]

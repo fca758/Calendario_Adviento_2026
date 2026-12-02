@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario de Adviento de Rapunzel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sky-effects" aria-hidden="true">
+    <div id="snow-layer"></div>
+    <div id="lantern-layer"></div>
+  </div>
+
+  <header class="hero">
+    <div class="crown-badge">☀️ 🎄 ✨</div>
+    <h1>Calendario de Adviento</h1>
+    <p class="subtitle">Un farolillo y una sorpresa cada día hasta Navidad</p>
+    <p id="status-banner" class="status-banner"></p>
+  </header>
+
+  <main>
+    <section id="calendar-grid" class="calendar-grid" aria-label="Días de Adviento"></section>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Cerrar">&times;</button>
+      <div class="modal-header">
+        <span id="modal-day-badge" class="day-badge">Día 1</span>
+        <h2 id="modal-title">Título</h2>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

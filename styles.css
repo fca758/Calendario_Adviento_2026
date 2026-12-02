@@ -1,0 +1,339 @@
+:root {
+  --bg-night: #170d2b;
+  --bg-purple: #2d184d;
+  --gold: #ffd166;
+  --gold-soft: #ffe8a3;
+  --crimson: #c1121f;
+  --pine: #2d6a4f;
+  --text: #fff8eb;
+  --muted: #d4c4e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Quicksand', system-ui, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #3d2169 0%, var(--bg-purple) 45%, var(--bg-night) 100%);
+  overflow-x: hidden;
+}
+
+.sky-effects {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+  animation: fall linear infinite;
+}
+
+.floating-lantern {
+  position: absolute;
+  bottom: -40px;
+  width: 18px;
+  height: 24px;
+  border-radius: 6px 6px 3px 3px;
+  background: radial-gradient(circle at 50% 60%, #fff3b0, #ff9f1c);
+  box-shadow: 0 0 14px rgba(255, 209, 102, 0.85);
+  opacity: 0.75;
+  animation: rise linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(105vh) rotate(360deg);
+  }
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) translateX(20px);
+    opacity: 0;
+  }
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 2.2rem 1rem 1rem;
+}
+
+.crown-badge {
+  font-size: 1.5rem;
+  letter-spacing: 0.35rem;
+}
+
+h1 {
+  margin: 0.4rem 0;
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  color: var(--gold);
+  text-shadow: 0 0 18px rgba(255, 209, 102, 0.4);
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.status-banner {
+  margin: 0.8rem auto 0;
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 209, 102, 0.14);
+  border: 1px solid rgba(255, 209, 102, 0.35);
+  color: var(--gold-soft);
+  font-size: 0.9rem;
+}
+
+.calendar-grid {
+  position: relative;
+  z-index: 1;
+  max-width: 1050px;
+  margin: 1.5rem auto 3rem;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 1rem;
+}
+
+.day-card {
+  position: relative;
+  aspect-ratio: 1 / 1.05;
+  border: 2px solid rgba(255, 209, 102, 0.45);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(72, 37, 118, 0.9), rgba(33, 16, 61, 0.95));
+  color: var(--text);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.day-card:hover:not(.locked) {
+  transform: translateY(-4px) scale(1.02);
+  border-color: var(--gold);
+  box-shadow: 0 10px 26px rgba(255, 209, 102, 0.28);
+}
+
+.day-card.opened {
+  background: linear-gradient(145deg, rgba(45, 106, 79, 0.9), rgba(27, 67, 50, 0.95));
+  border-color: var(--gold);
+}
+
+.day-card.locked {
+  opacity: 0.55;
+  cursor: not-allowed;
+  border-style: dashed;
+  border-color: rgba(212, 196, 232, 0.35);
+}
+
+.day-number {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: 2rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.day-icon {
+  font-size: 1.5rem;
+}
+
+.day-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(12, 6, 24, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: linear-gradient(160deg, #2d184d, #1c0f33);
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 0 36px rgba(255, 209, 102, 0.25);
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.8rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: var(--gold);
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.day-badge {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: var(--crimson);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.modal-header h2 {
+  margin: 0.5rem 0 0;
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  color: var(--gold);
+}
+
+.modal-body {
+  text-align: center;
+  line-height: 1.6;
+}
+
+.illustration-box {
+  margin: 1rem auto;
+  max-width: 240px;
+}
+
+.surprise-message {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 209, 102, 0.25);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-primary {
+  margin-top: 0.9rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #23113d;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Minijuego: Atrapa farolillos */
+.lantern-arena {
+  position: relative;
+  height: 240px;
+  border-radius: 14px;
+  background: linear-gradient(to top, #170d2b, #2a184a);
+  border: 1px solid rgba(255, 209, 102, 0.35);
+  overflow: hidden;
+  margin-top: 0.8rem;
+}
+
+.game-lantern {
+  position: absolute;
+  width: 34px;
+  height: 44px;
+  border-radius: 8px;
+  background: radial-gradient(circle at 50% 60%, #fff3b0, #ff9f1c);
+  box-shadow: 0 0 14px rgba(255, 209, 102, 0.9);
+  cursor: pointer;
+  border: none;
+}
+
+/* Minijuego: Memory */
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.memory-card {
+  aspect-ratio: 1;
+  border-radius: 10px;
+  border: 1px solid var(--gold);
+  background: #3d2169;
+  color: var(--gold);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.memory-card.flipped,
+.memory-card.matched {
+  background: #fff8eb;
+  color: #2d184d;
+}
+
+/* Minijuego: Rasca y gana */
+.scratch-wrap {
+  position: relative;
+  width: 280px;
+  height: 140px;
+  margin: 0.8rem auto;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+}
+
+.scratch-secret {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem;
+  background: #fff8eb;
+  color: #2d184d;
+  font-weight: 700;
+}
+
+.scratch-canvas {
+  position: relative;
+  z-index: 2;
+  touch-action: none;
+  cursor: crosshair;
+}
